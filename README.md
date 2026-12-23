@@ -6,7 +6,7 @@ RepriseOS is iPod classic firmware. vPod lets it run on your Innioasis Y2.
 
 - Small site: https://y1-community.github.io/repriseos-vpod/
 - Preview release and `rom_y2.zip`: https://github.com/y1-community/repriseos-vpod/releases/tag/0.5.5
-- SHA-256 of `rom_y2.zip`: `f82858d23387c55d3954322b23c5c6b6ab8d7ebd741373739cc7c454333a38b3`
+- SHA-256 of `rom_y2.zip`: `f49c09a23c2bb2e04ec317704ba9431a46f7fce5d76f3ed3b034c3896151cde7`
 - Main project, documentation and progress: https://ryan-specter.github.io/y2linux-vpod/
 - How to get it: https://ryan-specter.github.io/y2linux-vpod/get/
 
