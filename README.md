@@ -6,7 +6,7 @@ RepriseOS is iPod classic firmware. vPod, the iPod Classic emulator, runs it on 
 
 - Small site: https://y1-community.github.io/repriseos-vpod/
 - Preview release and `rom_y2.zip`: https://github.com/y1-community/repriseos-vpod/releases/tag/0.5.5
-- SHA-256 of `rom_y2.zip`: `c8f12ed3e357cbe0a875a5aeb65eed5ddf75683c8f49d9b1652f59a924186fe6`
+- SHA-256 of `rom_y2.zip`: `4717e7ff3722310746a0487ccf062a72f2563556a6bdb3c2e8ccf21dfec09cc3`
 - Main project, documentation and progress: https://ryan-specter.github.io/y2linux-vpod/
 - How to get it and all preview builds: https://ryan-specter.github.io/y2linux-vpod/get/#preview
 - For developers: https://ryan-specter.github.io/y2linux-vpod/developers/
