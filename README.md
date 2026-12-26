@@ -31,16 +31,18 @@ RepriseOS is iPod classic firmware. vPod, the iPod Classic emulator, runs it on 
 **Bluetooth, Wi-Fi and Audio Output settings are always close.** Hold **Menu/Back** and **Select/OK** together at any time, on any screen, on any firmware: iPod classic, RepriseOS, Rockbox, PodBox or RockPod. The Quick Menu opens over what you are doing. Turn the wheel to Bluetooth, Wi-Fi or Audio Output, press Select/OK to open it, then press Menu/Back to close the menu and go back. Your music keeps playing.
 
 **Power and Hold.** The Y2 has no separate Hold switch. A short press of **Power** turns Hold on or off on a lit screen. While Hold is on, the wheel, buttons and Quick Menu are ignored, but music keeps playing. Press Power again to unlock. On a dark screen, Power only wakes the screen; if Hold was on, press Power again to unlock. Hold Power for about 10 seconds to restart the Y2.
+
+FM radio and voice recording are not supported yet. See [what is not built yet](https://ryan-specter.github.io/y2linux-vpod/ipod-classic/#not-yet).
 ## Video
 
-**Video playback is fixed in the 24 December preview build.** H.264 movies play with sound, pause and resume, and replay from the start. While a film plays, press Select/OK to open the scrubber: turn the wheel to move the playhead, then press Select/OK to jump there. This was checked on the Y2 with the rebuilt package. Holding Next or Previous on a film still leaves a green picture after you let go; that fix is still to come. See [What works tonight](https://ryan-specter.github.io/y2linux-vpod/progress/).
+Short H.264 clips have played on the Y2, with pause and with the scrubber: press Select/OK to open the scrubber, turn the wheel to move the playhead, then press Select/OK to jump. Longer films and seeking can still freeze, turn green or stay black, and that part is being rewritten. See [What works so far](https://ryan-specter.github.io/y2linux-vpod/progress/#limits).
 
 ## What is inside
 
 - RepriseOS 0.5.5 for iPod classic hardware, run by vPod on the Y2.
 - The vPod extensions: Wi-Fi, Bluetooth, YouTube Music, Credits and Get More.
 - The osos 2.0.5 base firmware.
-- Fixed H.264 video playback and scrubber seeking, confirmed on the Y2.
+- H.264 video playback with pause and the scrubber.
 
 ## Build this zip yourself
 
